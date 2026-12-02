@@ -34,5 +34,11 @@
     "name": "Generative media i galeria promptów",
     "opis": "Wideo, obraz i dźwięk: gotowe prompty i ich warianty.",
     "kolor": 330
+  },
+  {
+    "id": "narzedzia",
+    "name": "Baza narzędzi",
+    "opis": "Przegląd narzędzi: do czego służą, jak je uruchomić i czym je zastąpić.",
+    "kolor": 100
   }
 ]
