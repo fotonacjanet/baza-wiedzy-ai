@@ -1,7 +1,7 @@
 // Offline: aplikacja z pamięci podręcznej, dane najpierw z sieci (świeże), a bez sieci z zapisanej kopii.
 const VERSION = "__VERSION__";
 const CACHE = "baza-ai-" + VERSION;
-const SHELL = ["./", "index.html", "data.json", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png"];
+const SHELL = ["./", "index.html", "data.json", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png", "archivo-latin.woff2", "archivo-latin-ext.woff2", "plex-mono-400.woff2", "plex-mono-400-ext.woff2"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
